@@ -1,0 +1,2 @@
+# Educational Keylogger Dependencies
+pynput>=1.7.6
